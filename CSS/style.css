@@ -1,0 +1,24 @@
+body{
+    background-image: url('https://media.istockphoto.com/id/2183025497/vector/smiley-emote-smiling-face-icon-cute-smile-sign-happy-emotion-symbol-emoticon-symbol-sign.jpg?s=612x612&w=0&k=20&c=il1P_8B1mL_ZdbBoyKiD1yP2nmMmFO-zFJyFemYFN9g=');
+    background-repeat: no repeat;
+    background-size: cover;
+    background-position: center;
+}
+h2{
+    color: rgb(145, 95, 31);
+    background-color: black;
+
+}
+.text{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+    text-align: center;
+}
+#container{
+    width: 200px;
+    height: 200px;
+    background-image: url('../html /instagram/insta png.jpg');
+    background-size: cover;
+    background-position: center;
+}
